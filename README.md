@@ -1,2 +1,5 @@
-# HaydenBenedict.github.io
-Portfolio website of Hayden Benedict, Electrical &amp; Mechatronics Technician
+# haydenbenedict.github.io
+
+Portfolio website of **Hayden Benedict**, Electrical & Mechatronics Technician (ISCET ESA certified).
+
+Live site: https://haydenbenedict.github.io
